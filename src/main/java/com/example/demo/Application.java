@@ -17,7 +17,8 @@ public class Application {
 	{
 		SpringApplication.run(Application.class, args);
 		System.out.println("welcome to user microservice...!");
-		
+		System.out.println("changes to get pull");
+
 	}
 
 }
